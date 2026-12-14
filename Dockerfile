@@ -1,5 +1,4 @@
-FROM openjdk:21
+FROM python:3.11-slim
 WORKDIR /app
-COPY Main.java .
-RUN javac Main.java
-CMD ["java", "Main"]
+COPY app.py .
+CMD ["python", "app.py"]
